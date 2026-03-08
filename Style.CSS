@@ -1,0 +1,142 @@
+/* body{
+    margin:0;
+    padding:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    }
+    
+    .card{
+    width:420px;
+    padding:30px;
+    text-align:center;
+    background:rgba(255,255,255,0.1);
+    backdrop-filter: blur(10px);
+    border-radius:20px;
+    color:white;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    }
+    
+    h1{
+    font-size:32px;
+    color:#FFD700;
+    }
+    
+    h2{
+    margin-top:0;
+    margin-bottom:20px;
+    }
+    
+    h3{
+    margin-top:15px;
+    color:#FFD700;
+    }
+    
+    .dua{
+    font-size:26px;
+    margin:10px 0;
+    color:#FFD700;
+    }
+    
+    .translation{
+    font-size:15px;
+    font-style:italic;
+    margin-bottom:10px;
+    }
+    
+    .blessing{
+    margin-top:15px;
+    font-size:15px;
+    line-height:1.6;
+    }
+    
+    button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    border-radius:20px;
+    background:#FFD700;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    }
+    
+    button:hover{
+    background:#c2a70e;
+    } */
+
+    body{
+        margin:0;
+        padding:0;
+        font-family: Arial, sans-serif;
+        /* Deep blue gradient background */
+        background: linear-gradient(135deg, #143D59, #1B4F72, #0F2A44);
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        height:100vh;
+    }
+    
+    .card{
+        width:420px;
+        padding:30px;
+        text-align:center;
+        /* Card background same dark blue shade */
+        background:#143D59;
+        border-radius:20px;
+        color:white;
+        box-shadow:0 10px 25px rgba(0,0,0,0.5);
+    }
+    
+    h1{
+        font-size:32px;
+        color:#FFD700; /* Golden heading */
+    }
+    
+    h2{
+        margin-top:0;
+        margin-bottom:20px;
+        color:#FFA500; /* Soft orange subtitle */
+    }
+    
+    h3{
+        margin-top:15px;
+        color:#FFD700; /* Golden Dua headings */
+    }
+    
+    .dua{
+        font-size:26px;
+        margin:10px 0;
+        color:#FFFFE0; /* Light golden Arabic text */
+        font-weight:bold;
+    }
+    
+    .translation{
+        font-size:15px;
+        font-style:italic;
+        margin-bottom:10px;
+    }
+    
+    .blessing{
+        margin-top:15px;
+        font-size:15px;
+        line-height:1.6;
+    }
+    
+    button{
+        margin-top:20px;
+        padding:10px 20px;
+        border:none;
+        border-radius:20px;
+        background:#FFD700; /* Bright golden button */
+        color:black;
+        font-weight:bold;
+        cursor:pointer;
+    }
+    
+    button:hover{
+        background:#FFA500; /* Slightly darker gold on hover */
+    }
